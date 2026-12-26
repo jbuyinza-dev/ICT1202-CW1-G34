@@ -1,0 +1,23 @@
+IPO TABLE - ICT1202 CW1, Group 34, Case 24 Version F (SACCO Loans)
+
+INPUT
+  1. Loan amount (UGX): whole number, 50,000 to 50,000,000
+  2. Number of guarantors offered: whole number, 0 to 10
+
+PROCESS
+  1. Check the loan amount. If impossible, name it and end.
+  2. Check the guarantors offered. If impossible, name it and end.
+  3. Find the guarantors required from the loan band:
+       50,000 to 1,000,000          -> 1
+       1,000,001 to 5,000,000       -> 2
+       5,000,001 to 20,000,000      -> 3
+       20,000,001 to 50,000,000     -> 4
+  4. If offered >= required: ACCEPTED,
+     otherwise: REJECTED (too few guarantors)
+  5. Extensions: guarantors still needed, loan band, next step
+
+OUTPUT
+  program name, client name, group number, loan amount, loan band,
+  guarantors offered, guarantors required, guarantors still needed,
+  decision, next step
+  OR an error message naming the wrong input (no slip)
