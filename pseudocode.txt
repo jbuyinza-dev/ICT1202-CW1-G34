@@ -1,0 +1,51 @@
+START
+    OUTPUT SACCO Loan Guarantor Checker
+    OUTPUT SACCO name
+    OUTPUT Group 34
+
+    INPUT loanAmount
+
+    IF loanAmount is not a whole number from 50000 to 50000000 THEN
+        OUTPUT "Invalid loan amount. Enter 50,000 to 50,000,000 UGX"
+    ELSE
+        INPUT guarantorsOffered
+
+        IF guarantorsOffered is not a whole number from 0 to 10 THEN
+            OUTPUT "Invalid number of guarantors offered. Enter 0 to 10"
+        ELSE
+        
+            IF loanAmount <= 1000000 THEN
+                guarantorsRequired = 1
+                loanBand = "50,000 to 1,000,000"
+            ELSE IF loanAmount <= 5000000 THEN
+                guarantorsRequired = 2
+                loanBand = "1,000,001 to 5,000,000"
+            ELSE IF loanAmount <= 20000000 THEN
+                guarantorsRequired = 3
+                loanBand = "5,000,001 to 20,000,000"
+            ELSE
+                guarantorsRequired = 4
+                loanBand = "20,000,001 to 50,000,000"
+            END IF
+
+            IF guarantorsOffered >= guarantorsRequired THEN
+                decision = "ACCEPTED"
+                stillNeeded = 0
+                nextStep = "Verify the guarantors"
+            ELSE
+                decision = "REJECTED (too few guarantors)"
+                stillNeeded = guarantorsRequired - guarantorsOffered
+                nextStep = "Bring more guarantors and apply again"
+            END IF
+
+            OUTPUT "LOAN APPLICATION SLIP"
+            OUTPUT "Loan amount (UGX)       : ", loanAmount
+            OUTPUT "Loan band (UGX)         : ", loanBand
+            OUTPUT "Guarantors offered      : ", guarantorsOffered
+            OUTPUT "Guarantors required     : ", guarantorsRequired
+            OUTPUT "Guarantors still needed : ", stillNeeded
+            OUTPUT "Decision                : ", decision
+            OUTPUT "Next step               : ", nextStep
+        END IF
+    END IF
+END
