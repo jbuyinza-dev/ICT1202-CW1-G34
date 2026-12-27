@@ -1,0 +1,8 @@
+Name; OGWANG DESMOND
+Reg. number; VU-BIT-2607-1707-DAY
+Role; IPO table and pseudo code draft
+contribution for CW1_g34; 
+     I created the IPO table 
+     Created the pseudo code 
+     Designed the flow chart
+     Carried out the personal test row execution and screenshot for Row 7
