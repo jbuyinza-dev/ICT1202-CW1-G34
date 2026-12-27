@@ -1,1 +1,10 @@
+Decision 1: How to choose the loan band
+We chose: if / else if
+We also considered: switch
+Why: Our loan bands are ranges, for example band 2 covers
+1,000,001 to 5,000,000. A switch only matches exact values,so if / else if fits the SACCO's rules better.
 
+Decision 2: How to store the rates and limits
+We chose: named constants (#define)
+We also considered: typing the numbers in the code
+Why: If the SACCO changes a limit, we edit it in one place,and the name shows what the number means.
