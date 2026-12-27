@@ -1,0 +1,9 @@
+Name:          Mugabi Kevin Abigile
+Reg. number:   VU-DIT-2607-4192-DAY
+Role:          Coder and tester
+
+
+What I produced:
+- Named constants, startup banner, and input validation checks in C (cw1_g34)
+- Personal test row execution and screenshot evidence for Test Row 2 (row2_Mugabi.png)
+
