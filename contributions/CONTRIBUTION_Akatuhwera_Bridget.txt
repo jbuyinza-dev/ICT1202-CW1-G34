@@ -1,0 +1,13 @@
+Name: Akatuhwera Bridget
+Reg. number:  VU-BSE-2607-3452-DAY
+Role: C Coder
+
+What I produced:
+- The program startup section for Case 24, Version F (SACCO Loans), displaying the program title, client, group number, case and version.
+- Named constants for the minimum and maximum loan amounts (UGX 50,000 and UGX 50,000,000).
+- Named constants for the upper limits of the four loan bands and the number of guarantors required in each band.
+- Named constants for the permitted number of guarantors offered (0 to 10).
+- The loan amount and guarantor input prompts, in the order specified by the IPO table, with integer variables for the whole-number inputs.
+
+My main commits:
+42dff5b (HEAD -> master) Add program startup and named constants
