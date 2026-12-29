@@ -1,0 +1,44 @@
+FLOWCHART CONTRIBUTION
+ICT1202-CW1-G34
+
+PROJECT: ICT SACCO LOAN APPLICATION SYSTEM
+
+START
+  |
+  v
+Enter Loan Amount
+  |
+  v
+Is Amount Between
+UGX 50,000 and 50,000,000?
+  |
+  +---- NO ----> Reject Application
+  |
+ YES
+  |
+  v
+Enter Number of Guarantors
+  |
+  v
+Validate Number of Guarantors
+(0 - 10)
+  |
+  v
+Determine Required Guarantors
+  |
+  v
+Are Offered Guarantors
+Sufficient?
+  |
+  +---- NO ----> Reject Application
+  |
+ YES
+  |
+  v
+Accept Loan Application
+  |
+  v
+Print Decision Slip
+  |
+  v
+END
