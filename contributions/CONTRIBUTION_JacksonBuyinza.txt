@@ -1,0 +1,16 @@
+Name: Buyinza Jackson
+Reg No. VU-BBC-2607-1381-DAY
+Role: Group Leader and Repository Manager
+
+My Contributions;
+    I created the public Repository for our programming fundamentals coursework group D-G34 and invited all the members as collaborators.
+    I craeted the initial Repository structure for design documents, source code, contribution statement, source code and the test screenshots.
+    I also Prepared the README.txt and the DESIGN_DECISIONS.txt files.
+    I manage and monitered members commits, uploads and the organisation fo the Coursework files.
+    I did my personal test Row 1 using Loan amount UGX 1000001 with 1 guarantor.
+    I also uploaded the screenshot to tests/row1_JacksonBuyinza.png01.
+
+My commits:
+    f359a7b - Fix Repository folder structure and the README filename.
+    4e4062b - Add starter DESIGN_DECISIONS.txt.
+    b482ad2 - Add Jackson Row 1 screenshot.
