@@ -35,7 +35,7 @@ int main(void)
     printf("       SACCO LOAN APPLICATION SYSTEM\n");
     printf("========================================\n");
 
-    printf("Enter client's business name: ");
+    printf("SACCO Loans Officer: ");
     if (fgets(businessName, sizeof(businessName), stdin) == NULL) {
         printf("Error reading business name.\n");
         return 1;
