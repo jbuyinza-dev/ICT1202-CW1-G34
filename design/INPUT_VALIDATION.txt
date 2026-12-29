@@ -1,0 +1,114 @@
+INPUT VALIDATION - ICT1202 CW1, Group 34, Case 24 Version F (SACCO Loans)
+
+This file explains the input validation in src/SACCO_LOAN.c and how to
+test it.
+
+
+1. WHAT THE VALIDATION DOES
+
+The program takes two numbers: the loan amount and the number of
+guarantors offered. Each one must pass two checks, in this order:
+
+  Check 1. It is a whole number.
+  Check 2. It is inside the allowed range:
+             loan amount         50,000 to 50,000,000
+             guarantors offered  0 to 10
+
+If a check fails, the program prints an error that names the wrong
+input, prints no slip, and ends. This follows the IPO table.
+
+
+2. THE PROBLEM WE FIXED
+
+The first version read each number up to the first character that is
+not a digit, and ignored the rest. This gave three faults.
+
+  Fault 1. A decimal number of guarantors was accepted.
+           Typing 2.9 was read as 2, and the loan was ACCEPTED.
+
+  Fault 2. A wrong loan amount was blamed on the guarantors.
+           Typing 1000000.5 was read as 1000000. The ".5" that was left
+           over was then read as the number of guarantors, so the error
+           said "Invalid number of guarantors".
+
+  Fault 3. A value outside the range ended the program with exit
+           status 0, which means success. Other wrong inputs ended it
+           with exit status 1.
+
+
+3. HOW WE FIXED IT
+
+  Fix 1. The program reads the number and also the character typed
+         straight after it. The input is a whole number only if that
+         character is Enter. So "2.9", "500,000", and "60000abc" are
+         all refused, each for the correct input.
+
+  Fix 2. Both "whole number" errors show an example, because not every
+         user knows the term:
+           Enter a whole number, e.g. 500000 (not 500000.5 or 500,000).
+           Enter a whole number, e.g. 3 (not 2.5 or three).
+
+  Fix 3. Every wrong input ends the program with exit status 1.
+
+The band logic was not changed. It was tested at every band limit (see
+section 5) and every result matched the IPO table.
+
+
+4. HOW TO BUILD AND RUN THE PROGRAM
+
+On Linux:
+    gcc -Wall -Wextra -o SACCO_LOAN src/SACCO_LOAN.c
+    ./SACCO_LOAN
+
+On Windows, with MinGW:
+    gcc -Wall -Wextra -o SACCO_LOAN.exe src\SACCO_LOAN.c
+    SACCO_LOAN.exe
+
+The program asks for the client's business name, then the loan amount,
+then the number of guarantors offered. Press Enter after each one. Type
+the numbers with no spaces and no commas.
+
+To see the exit status after a run:
+    Linux:    echo $?
+    Windows:  echo %ERRORLEVEL%
+
+
+5. TESTS
+
+Run the program once for each line. Any business name will do.
+
+Valid inputs. The program prints the slip and ends with exit status 0.
+
+  Loan amount   Guarantors   Band   Required   Decision
+  -----------   ----------   ----   --------   -------------------------
+  50000         1            1      1          ACCEPTED
+  1000000       0            1      1          REJECTED, 1 more needed
+  1000001       2            2      2          ACCEPTED
+  5000000       1            2      2          REJECTED, 1 more needed
+  5000001       3            3      3          ACCEPTED
+  20000000      3            3      3          ACCEPTED
+  20000001      3            4      4          REJECTED, 1 more needed
+  50000000      4            4      4          ACCEPTED
+
+Wrong loan amount. The program does not ask for the guarantors. It
+prints "ERROR: Invalid loan amount." and the second line below, prints
+no slip, and ends with exit status 1.
+
+  Loan amount   Second line of the error
+  -----------   ----------------------------------------------------------
+  49999         Loan must be between UGX 50000 and UGX 50000000.
+  50000001      Loan must be between UGX 50000 and UGX 50000000.
+  1000000.5     Enter a whole number, e.g. 500000 (not 500000.5 or 500,000).
+  500,000       Enter a whole number, e.g. 500000 (not 500000.5 or 500,000).
+  abc           Enter a whole number, e.g. 500000 (not 500000.5 or 500,000).
+
+Wrong number of guarantors. Type 60000 for the loan amount. The program
+prints "ERROR: Invalid number of guarantors." and the second line below,
+prints no slip, and ends with exit status 1.
+
+  Guarantors    Second line of the error
+  ----------    ----------------------------------------------------------
+  11            Guarantors must be between 0 and 10.
+  -1            Guarantors must be between 0 and 10.
+  2.9           Enter a whole number, e.g. 3 (not 2.5 or three).
+  three         Enter a whole number, e.g. 3 (not 2.5 or three).
