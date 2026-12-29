@@ -4,11 +4,11 @@ Role: Group Leader and Repository Manager
 
 My Contributions;
     I created the public Repository for our programming fundamentals coursework group D-G34 and invited all the members as collaborators.
-    I craeted the initial Repository structure for design documents, source code, contribution statement, source code and the test screenshots.
+    I created the initial Repository structure for design documents, source code, contribution statement, source code and the test screenshots.
     I also Prepared the README.txt and the DESIGN_DECISIONS.txt files.
     I manage and monitered members commits, uploads and the organisation fo the Coursework files.
     I did my personal test Row 1 using Loan amount UGX 1000001 with 1 guarantor.
-    I also uploaded the screenshot to tests/row1_JacksonBuyinza.png01.
+    I also uploaded the screenshot to tests/row1_JacksonBuyinza.png
 
 My commits:
     f359a7b - Fix Repository folder structure and the README filename.
