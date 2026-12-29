@@ -17,9 +17,9 @@ We chose: checking that the input is awhole number and checking the character im
 We also considered: reading the number without checking the characters entered after it.
 Why: This prevents invalid entries such as 2.9, 500,0000 and 60000abc  from being accepted as valid numbers.
 
-Decision 4: When to check whetheran input is valid
+Decision 4: When to check whether an input is valid
 
-We choose: checkoing each input before continuing with the calculations.
+We choose: checking each input before continuing with the calculations.
 We also considered: collecting all the inputs first and validating them afterwards.
 Why: This allows the program to stop immediately when an invalid Loan amount or guarantor number is enetered.
 It also prevents calculations and a loan slip from being produced using invalid information.
