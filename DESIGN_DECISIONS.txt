@@ -1,10 +1,31 @@
 Decision 1: How to choose the loan band
+
 We chose: if / else if
 We also considered: switch
 Why: Our loan bands are ranges, for example band 2 covers
 1,000,001 to 5,000,000. A switch only matches exact values,so if / else if fits the SACCO's rules better.
 
 Decision 2: How to store the rates and limits
+
 We chose: named constants (#define)
 We also considered: typing the numbers in the code
 Why: If the SACCO changes a limit, we edit it in one place,and the name shows what the number means.
+
+Decision 3: How to validate numerical inputs
+
+We chose: checking that the input is awhole number and checking the character immediately after it.
+We also considered: reading the number without checking the characters entered after it.
+Why: This prevents invalid entries such as 2.9, 500,0000 and 60000abc  from being accepted as valid numbers.
+
+Decision 4: When to check whetheran input is valid
+
+We choose: checkoing each input before continuing with the calculations.
+We also considered: collecting all the inputs first and validating them afterwards.
+Why: This allows the program to stop immediately when an invalid Loan amount or guarantor number is enetered.
+It also prevents calculations and a loan slip from being produced using invalid information.
+
+Decision 5: How to decide whether to accept a loan or reject it
+
+We choose accepting when the guarantors offered are equal to the the guarantors required.
+We also considered accepting when only the number offered is equal to the number required.
+Why: an application who offers more gurantors than required should still be accepted. If the number offered is lessthan the number required, the application is rejected and the program calculates how many more guarantors are needed.
