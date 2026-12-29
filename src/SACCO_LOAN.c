@@ -29,6 +29,7 @@ int main(void)
     char businessName[MAX_NAME_LEN];
     long long loan;
     int offered, band, required, shortfall;
+    char after; /* the character typed straight after a number */
 
     printf("========================================\n");
     printf("       SACCO LOAN APPLICATION SYSTEM\n");
@@ -49,27 +50,30 @@ int main(void)
     printf("========================================\n");
 
     printf("\nEnter loan amount (UGX): ");
-    if (scanf("%lld", &loan) != 1) {
-        printf("ERROR: Invalid loan amount. Enter a whole number.\n");
+    /* A whole number is followed directly by Enter. */
+    if (scanf("%lld%c", &loan, &after) != 2 || after != '\n') {
+        printf("ERROR: Invalid loan amount.\n");
+        printf("Enter a whole number, e.g. 500000 (not 500000.5 or 500,000).\n");
         return 1;
     }
 
     if (loan < MIN_LOAN || loan > MAX_LOAN) {
         printf("\nERROR: Invalid loan amount.\n");
         printf("Loan must be between UGX %lld and UGX %lld.\n", MIN_LOAN, MAX_LOAN);
-        return 0;
+        return 1;
     }
 
     printf("Enter number of guarantors offered: ");
-    if (scanf("%d", &offered) != 1) {
+    if (scanf("%d%c", &offered, &after) != 2 || after != '\n') {
         printf("\nERROR: Invalid number of guarantors.\n");
+        printf("Enter a whole number, e.g. 3 (not 2.5 or three).\n");
         return 1;
     }
 
     if (offered < MIN_GUARANTORS || offered > MAX_GUARANTORS) {
         printf("\nERROR: Invalid number of guarantors.\n");
         printf("Guarantors must be between %d and %d.\n", MIN_GUARANTORS, MAX_GUARANTORS);
-        return 0;
+        return 1;
     }
 
     if (loan <= BAND1_MAX) {
