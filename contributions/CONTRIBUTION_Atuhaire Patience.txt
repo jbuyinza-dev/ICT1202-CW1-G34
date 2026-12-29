@@ -2,4 +2,9 @@ Name: ATUHAIRE PATIENCE
 Reg. number:  VU-DIT-2607-0420-DAY
 Role: IPO table, Pseudocode
 
-My Contribution : I contributed to the ICT1202 CW1 Group34 project by preparing and uploading the IPO table and Pseudocode files 
+Contribution
+ I prepared the IPO Table 
+ Pseudocode was also created
+ Identified the inputs, processes and output
+commits
+  d31fc33

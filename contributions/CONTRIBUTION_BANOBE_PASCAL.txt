@@ -1,0 +1,22 @@
+Name: Banobe Pascal
+Reg. number: VU-BCD-2607-3772-DAY
+Role: C Coder - band logic and input validation
+
+What I produced:
+- Input validation in src/SACCO_LOAN.c that accepts only a whole number
+  for the loan amount and for the number of guarantors offered. Before
+  this, 2.9 guarantors was accepted as 2 and the loan was approved, and
+  a loan amount of 1000000.5 was reported as an invalid number of
+  guarantors.
+- An example of a valid value in both error messages, for instance
+  "Enter a whole number, e.g. 3 (not 2.5 or three)."
+- The same exit status, 1, for every invalid input. A value outside the
+  allowed range ended with status 0 before.
+- A check of the band logic at every band boundary: 50,000, 1,000,000,
+  1,000,001, 5,000,000, 5,000,001, 20,000,000, 20,000,001, and
+  50,000,000. Each one gave the band and the number of guarantors
+  required that the IPO table states, so the band logic needed no
+  change.
+
+My main commits:
+8643829 Reject input that is not a whole number
