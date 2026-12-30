@@ -1,0 +1,14 @@
+Name: Kukundakwe Leticia
+REG: VU-BBC-2607-1545
+Role: Tester
+
+What i produced
+
+    Ran my personal row data for case 24, version F.
+    Compared the program output with the expected result and recoreded anmd recorded whether the results passed.
+    captured and uploaded my personal test screenshot, row5_Kukundakwe_leticia.png.
+
+
+    Commit IDs:
+    
+
