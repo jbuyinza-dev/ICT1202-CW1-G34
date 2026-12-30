@@ -2,8 +2,8 @@ ICT1202 PROGRAMMING FUNDAMENTALS
 COURSEWORK ONE
 
 REPOSITORY: https://github.com/jbuyinza-dev/ICT1202-CW1-G34
-FINAL TAG: cw1-final (TO BE CREATED)
-FULL COMMIT ID: TO BE ADDED AFTER CREATING THE FINAL TAG
+FINAL TAG: cw1-final
+FULL COMMIT ID: 5899fab32096012d567b94e5d99e306df4313053
 
 GROUP: D-G34
 CASE: 24
@@ -86,7 +86,7 @@ Run the program:
 
 The final repository tag is cw1-final.
 
-The full commit ID must be obtained after creating the final tag using:
+The full commit ID is the tagged commit shown at the top of this README. To verify it, use:
 
 git rev-parse cw1-final
 
