@@ -1,0 +1,28 @@
+· Name: Ayman Haroun Zakaria
+
+· Reg. number: VU-BBC-2603-2973-DAY
+
+· Role: Software Tester and Testing Documentation
+
+
+I contributed on:
+
+Participated in testing the SACCO Loan Application System to verify that the program was functioning correctly.
+ Executed different test cases using valid and invalid loan amounts and guarantor numbers.
+
+ Tested the program’s input validation, including loan amounts below the minimum limit and above the maximum limit.
+
+ Tested different loan categories to verify that the correct number of guarantors was required for each loan band.
+
+Tested successful and unsuccessful loan applications to confirm that the program displayed the correct ACCEPTED or REJECTED status.
+
+Checked whether the program correctly calculated and displayed the number of additional guarantors required when an application did not meet the requirements.
+
+ Captured screenshots of the test executions to provide evidence of the program’s behaviour and results.
+
+ Uploaded and organized the testing screenshots in the project’s tests folder on GitHub.
+
+
+Main Contribution:
+
+My main responsibility was testing the program and providing screenshot evidence to demonstrate its functionality, input validation, and loan decision making process.
