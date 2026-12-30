@@ -1,24 +1,23 @@
 ICT1202 PROGRAMMING FUNDAMENTALS
 COURSEWORK ONE
 
-PROJECT: SACCO LOAN APPLICATION SYSTEM
+REPOSITORY: https://github.com/jbuyinza-dev/ICT1202-CW1-G34
+FINAL TAG: cw1-final (TO BE CREATED)
+FULL COMMIT ID: TO BE ADDED AFTER CREATING THE FINAL TAG
 
 GROUP: D-G34
 CASE: 24
 VERSION: F
 
-GITHUB REPOSITORY:
-https://github.com/jbuyinza-dev/ICT1202-CW1-G34
-
+PROJECT: SACCO LOAN APPLICATION SYSTEM
 
 1. PROJECT DESCRIPTION
 
 This project is a SACCO Loan Application System developed using the C programming language.
 
-The system accepts a loan amount and the number of guarantors offered. It checks whether the information is valid, determines the loan band and required guarantors, and displays whether the application is accepted or rejected.
+The system accepts a loan amount and the number of guarantors offered. It validates the inputs, determines the correct loan band and required number of guarantors, and displays whether the application is accepted or rejected.
 
-
-2. GROUP MEMBERS
+2. GROUP MEMBERS AND ROLES
 
 1. Buyinza Jackson – VU-BBC-2607-1381-DAY – Group Leader and Repository Manager
 2. Atuhaire Patience – VU-DIT-2607-0420-DAY – Problem Analyst
@@ -33,36 +32,66 @@ The system accepts a loan amount and the number of guarantors offered. It checks
 11. Kukundakwe Leticia – VU-BCD-2607-1545-DAY – Tester and Documenter
 12. Tayebwa Ebons – VU-BBC-2607-4086-DAY – Tester and Documenter
 
-
 3. MAIN FEATURES
 
-- Validates the loan amount.
-- Validates the number of guarantors.
+- Validates loan amounts between UGX 50,000 and UGX 50,000,000.
+- Validates the number of guarantors offered between 0 and 10.
+- Checks that numerical inputs are whole numbers.
 - Determines the correct loan band.
 - Calculates the required number of guarantors.
-- Accepts or rejects the application.
-- Displays the application results.
+- Accepts or rejects loan applications based on guarantor requirements.
 
+4. ADDITIONAL FEATURES
 
-4. PROJECT FILES
+The program includes the following additional features:
 
-The repository contains the program source code, pseudocode, IPO table, flowchart, testing materials, design decisions and individual contribution statements.
+1. Loan band display: Shows the loan band assigned to the applicant.
+2. Guarantor shortfall calculation: Shows how many additional guarantors are needed when an application is rejected.
+3. Next-step guidance: Displays instructions to either proceed with processing or return to the applicant.
 
+5. PROJECT FILES
 
-5. PROGRAM COMPILATION
+The repository contains:
 
-The final source-code filename and compilation instructions will be confirmed after the group agrees on the final program.
+- src/ – C source code.
+- design/ – IPO table, pseudocode and flowchart.
+- tests/ – Test screenshots and testing evidence.
+- contributions/ – Individual contribution statements.
+- DESIGN_DECISIONS.txt – Group design decisions.
+- README.txt – Project documentation.
 
+6. COMPILATION AND EXECUTION
 
-6. ADDITIONAL FEATURES
+Requirements:
+- GCC compiler.
+- Windows computer with MSYS2 UCRT64 terminal, or another GCC-supported environment.
 
-The group will confirm the final additional features before submission.
+Windows compilation:
 
+gcc -Wall -Wextra -std=c11 -o SACCO_LOAN.exe src/SACCO_LOAN.c
+
+Run the program:
+
+./SACCO_LOAN.exe
+
+Linux compilation:
+
+gcc -Wall -Wextra -std=c11 -o SACCO_LOAN src/SACCO_LOAN.c
+
+Run the program:
+
+./SACCO_LOAN
 
 7. FINAL SUBMISSION
 
-Final GitHub tag: To be added after final review.
+The final repository tag is cw1-final.
 
-Full commit ID: To be added after creating the final tag.
+The full commit ID must be obtained after creating the final tag using:
 
-Each group member will submit the final ZIP file through their own V-Class account.
+git rev-parse cw1-final
+
+Each group member must submit the final ZIP file through their own V-Class account.
+
+FINAL ZIP FILE NAME:
+
+ICT1202_CW1_G34.zip
