@@ -1,5 +1,12 @@
 Name: Kukundakwe Leticia
 Reg. No.: VU-BCD-2607-1545-DAY
-Role: Tester
-Contribution: The group leader operated the program, ran the assigned test scenarios and prepared the testing screenshots for this tester role.
-Evidence: tests/row5_LeticiaKukundakwe.png
+Role: Tester and Documentor
+Contribution: 
+
+I personally tested the SACCO Loan Application system using my assigned Row 5 test data case 24, Version F.
+I entered Loan amount of UGX 20,000,001 and 4 Guarantors.
+I checked the system assigned Loan Band 4, required 4 guarantors, and displayed ACCEPTED.
+I captured and submitted my personal testing screenshot
+
+Evidence: 
+tests/row5_LeticiaKukundakwe.png
